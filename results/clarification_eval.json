@@ -1,0 +1,196 @@
+{
+  "accuracy": 0.9166666666666666,
+  "correct": 11,
+  "n": 12,
+  "cases": [
+    {
+      "id": "M1",
+      "group": "missing slot",
+      "user": "I want Chinese food.",
+      "expected": "follow_up",
+      "predicted": "follow_up",
+      "slot": "area",
+      "confidence": 0.0,
+      "reply": "What area are you looking for?",
+      "match": true
+    },
+    {
+      "id": "M2",
+      "group": "missing slot",
+      "user": "I want a cheap place.",
+      "expected": "follow_up",
+      "predicted": "follow_up",
+      "slot": "area",
+      "confidence": 0.0,
+      "reply": "What area are you looking for?",
+      "match": true
+    },
+    {
+      "id": "M3",
+      "group": "missing slot",
+      "user": "Find me somewhere in the centre.",
+      "expected": "follow_up",
+      "predicted": "follow_up",
+      "slot": "food",
+      "confidence": 0.0,
+      "reply": "What kind of food would you like?",
+      "match": true
+    },
+    {
+      "id": "A1",
+      "group": "misspelled value",
+      "user": "I want chainese food.",
+      "expected": "implicit",
+      "predicted": "implicit",
+      "slot": "food",
+      "confidence": 0.93,
+      "reply": "OK, chinese food. In what area?",
+      "match": true
+    },
+    {
+      "id": "A2",
+      "group": "misspelled value",
+      "user": "Find me something in the senter.",
+      "expected": "implicit",
+      "predicted": "implicit",
+      "slot": "area",
+      "confidence": 0.93,
+      "reply": "OK, in the centre. What kind of food would you like?",
+      "match": true
+    },
+    {
+      "id": "O1",
+      "group": "unsupported value",
+      "user": "I want asian food.",
+      "expected": "explicit",
+      "predicted": "explicit",
+      "slot": "food",
+      "confidence": 0.0,
+      "reply": "I didn't catch the food. Please choose from british, chinese, indian, italian, japanese or vegetarian.",
+      "match": true
+    },
+    {
+      "id": "O2",
+      "group": "unsupported value",
+      "user": "Find me a midscale place.",
+      "expected": "explicit",
+      "predicted": "explicit",
+      "slot": "pricerange",
+      "confidence": 0.0,
+      "reply": "I didn't catch the price range. Please choose from cheap, expensive or moderate.",
+      "match": true
+    },
+    {
+      "id": "O3",
+      "group": "unsupported value",
+      "user": "I'm looking for oriental food in the west.",
+      "expected": "explicit",
+      "predicted": "explicit",
+      "slot": "food",
+      "confidence": 0.0,
+      "reply": "I didn't catch the food. Please choose from british, chinese, indian, italian, japanese or vegetarian.",
+      "match": true
+    },
+    {
+      "id": "N1",
+      "group": "noisy ASR",
+      "user": "i want a cheap chainese place",
+      "expected": "implicit",
+      "predicted": "implicit",
+      "slot": "food",
+      "confidence": 0.93,
+      "reply": "OK, chinese food. In what area?",
+      "match": true
+    },
+    {
+      "id": "N2",
+      "group": "noisy ASR",
+      "user": "modrate japanees food",
+      "expected": "implicit",
+      "predicted": "implicit",
+      "slot": "food",
+      "confidence": 0.93,
+      "reply": "OK, japanese food. In what area?",
+      "match": true
+    },
+    {
+      "id": "N3",
+      "group": "noisy ASR",
+      "user": "i want a restarant in the senter",
+      "expected": "explicit",
+      "predicted": "implicit",
+      "slot": "area",
+      "confidence": 0.93,
+      "reply": "OK, in the centre. What kind of food would you like?",
+      "match": false
+    },
+    {
+      "id": "N4",
+      "group": "noisy ASR",
+      "user": "book for to people at seven",
+      "expected": "follow_up",
+      "predicted": "follow_up",
+      "slot": "area",
+      "confidence": 0.0,
+      "reply": "What area are you looking for?",
+      "match": true
+    }
+  ],
+  "stress_cases": [
+    {
+      "id": "S1",
+      "user": "Can you find a budget veggie place downtown?",
+      "expected": "none",
+      "why": "all three constraints map safely through synonyms",
+      "predicted": "none",
+      "slot": null,
+      "confidence": 0.0,
+      "reply": null,
+      "match": true
+    },
+    {
+      "id": "S2",
+      "user": "I want thai food in the centre.",
+      "expected": "explicit",
+      "why": "a real cuisine outside the supported list",
+      "predicted": "explicit",
+      "slot": "food",
+      "confidence": 0.0,
+      "reply": "I didn't catch the food. Please choose from british, chinese, indian, italian, japanese or vegetarian.",
+      "match": true
+    },
+    {
+      "id": "S3",
+      "user": "I want a cheep chines place.",
+      "expected": "implicit",
+      "why": "spelling noise on two slots",
+      "predicted": "implicit",
+      "slot": "food",
+      "confidence": 0.93,
+      "reply": "OK, chinese food. In what area?",
+      "match": true
+    },
+    {
+      "id": "S4",
+      "user": "Find me somewhere fancy.",
+      "expected": "follow_up or explicit",
+      "why": "vague price wording",
+      "predicted": "follow_up",
+      "slot": "area",
+      "confidence": 0.0,
+      "reply": "What area are you looking for?",
+      "match": true
+    },
+    {
+      "id": "S5",
+      "user": "Not chinese, actually italian in the centre.",
+      "expected": "limitation",
+      "why": "self-correction and negation inside one turn",
+      "predicted": "follow_up",
+      "slot": "pricerange",
+      "confidence": 0.0,
+      "reply": "What price range would you like?",
+      "match": false
+    }
+  ]
+}

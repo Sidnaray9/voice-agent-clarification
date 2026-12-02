@@ -1,0 +1,14 @@
+[
+  {"id": "M1", "group": "missing slot", "user": "I want Chinese food.", "expected": "follow_up"},
+  {"id": "M2", "group": "missing slot", "user": "I want a cheap place.", "expected": "follow_up"},
+  {"id": "M3", "group": "missing slot", "user": "Find me somewhere in the centre.", "expected": "follow_up"},
+  {"id": "A1", "group": "misspelled value", "user": "I want chainese food.", "expected": "implicit"},
+  {"id": "A2", "group": "misspelled value", "user": "Find me something in the senter.", "expected": "implicit"},
+  {"id": "O1", "group": "unsupported value", "user": "I want asian food.", "expected": "explicit"},
+  {"id": "O2", "group": "unsupported value", "user": "Find me a midscale place.", "expected": "explicit"},
+  {"id": "O3", "group": "unsupported value", "user": "I'm looking for oriental food in the west.", "expected": "explicit"},
+  {"id": "N1", "group": "noisy ASR", "user": "i want a cheap chainese place", "expected": "implicit"},
+  {"id": "N2", "group": "noisy ASR", "user": "modrate japanees food", "expected": "implicit"},
+  {"id": "N3", "group": "noisy ASR", "user": "i want a restarant in the senter", "expected": "explicit"},
+  {"id": "N4", "group": "noisy ASR", "user": "book for to people at seven", "expected": "follow_up"}
+]

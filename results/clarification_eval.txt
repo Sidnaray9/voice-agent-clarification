@@ -1,0 +1,33 @@
+Clarification move accuracy: 11/12 (0.917)
+
+  missing slot       3/3
+  misspelled value   2/2
+  unsupported value  3/3
+  noisy ASR          3/4
+
+Confusion (expected -> predicted):
+  explicit   -> explicit   3
+  explicit   -> implicit   1
+  follow_up  -> follow_up  4
+  implicit   -> implicit   4
+
+Per case:
+  ok   M1  'I want Chinese food.'                           expected=follow_up predicted=follow_up conf=0.0
+  ok   M2  'I want a cheap place.'                          expected=follow_up predicted=follow_up conf=0.0
+  ok   M3  'Find me somewhere in the centre.'               expected=follow_up predicted=follow_up conf=0.0
+  ok   A1  'I want chainese food.'                          expected=implicit  predicted=implicit  conf=0.93
+  ok   A2  'Find me something in the senter.'               expected=implicit  predicted=implicit  conf=0.93
+  ok   O1  'I want asian food.'                             expected=explicit  predicted=explicit  conf=0.0
+  ok   O2  'Find me a midscale place.'                      expected=explicit  predicted=explicit  conf=0.0
+  ok   O3  "I'm looking for oriental food in the west."     expected=explicit  predicted=explicit  conf=0.0
+  ok   N1  'i want a cheap chainese place'                  expected=implicit  predicted=implicit  conf=0.93
+  ok   N2  'modrate japanees food'                          expected=implicit  predicted=implicit  conf=0.93
+  MISS N3  'i want a restarant in the senter'               expected=explicit  predicted=implicit  conf=0.93
+  ok   N4  'book for to people at seven'                    expected=follow_up predicted=follow_up conf=0.0
+
+Stress cases (not scored):
+  S1  'Can you find a budget veggie place downtown?'   expected=none                   predicted=none
+  S2  'I want thai food in the centre.'                expected=explicit               predicted=explicit
+  S3  'I want a cheep chines place.'                   expected=implicit               predicted=implicit
+  S4  'Find me somewhere fancy.'                       expected=follow_up or explicit  predicted=follow_up
+  S5  'Not chinese, actually italian in the centre.'   expected=limitation             predicted=follow_up

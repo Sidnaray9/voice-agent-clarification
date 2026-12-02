@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+*.env
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+
+# data and recordings
+data/*
+!data/README.md
+!data/restaurants.json
+*.wav
+*.webm
+*.mp3

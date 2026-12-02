@@ -1,0 +1,7 @@
+[
+  {"id": "S1", "user": "Can you find a budget veggie place downtown?", "expected": "none", "why": "all three constraints map safely through synonyms"},
+  {"id": "S2", "user": "I want thai food in the centre.", "expected": "explicit", "why": "a real cuisine outside the supported list"},
+  {"id": "S3", "user": "I want a cheep chines place.", "expected": "implicit", "why": "spelling noise on two slots"},
+  {"id": "S4", "user": "Find me somewhere fancy.", "expected": "follow_up or explicit", "why": "vague price wording"},
+  {"id": "S5", "user": "Not chinese, actually italian in the centre.", "expected": "limitation", "why": "self-correction and negation inside one turn"}
+]

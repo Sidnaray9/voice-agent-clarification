@@ -1,0 +1,9 @@
+llm:
+  model: llama3.1:8b-instruct-q4_K_M   # any Ollama chat model works
+  url: http://localhost:11434/api/chat
+  temperature: 0.2
+asr:
+  whisper_size: small                  # tiny | base | small | medium
+rag:
+  passages: data/wiki_passages.jsonl   # built by scripts/build_wiki_passages.py
+  max_passages: 50000

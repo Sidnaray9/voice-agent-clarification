@@ -1,0 +1,10 @@
+# dialogue manager, tools, evaluation
+requests>=2.31
+pyyaml>=6.0
+pytest>=8.0
+# speech and spoken QA (optional for the text-only agent)
+openai-whisper>=20240930
+gTTS>=2.5
+scikit-learn>=1.4
+jiwer>=3.0
+datasets>=2.19
